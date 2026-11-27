@@ -1,8 +1,8 @@
 name: Auto Reading Bot
 
 on:
-  schedule:
-      - cron: '14 17 * * *'
+  # schedule:
+      # - cron: '14 17 * * *'
       
   # 拉取请求触发，用于测试阅读
   pull_request:
